@@ -60,9 +60,10 @@ function Card({ profissional }: { profissional: IProfissional }) {
                 </ItemInformacoesEstilizado>
                 <ItemEstilizado>
                     <Rating
-                        name="simple-controlled"
+                        name={`rating-${profissional.id}`}
                         value={profissional.nota}
                         readOnly={true}
+                        aria-label={`Avaliação: ${profissional.nota} de 5 estrelas`}
                     />
                 </ItemEstilizado>
             </ListaEstilizada>

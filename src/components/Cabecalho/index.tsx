@@ -16,18 +16,37 @@ const Container = styled.div`
     flex-grow: .1;
 `
 
-const LinkEstilizado = styled.a`
+const ButtonEstilizado = styled.button`
  color: var(--azul-escuro);
  font-weight: 700;
+ background: none;
+ border: none;
+ cursor: pointer;
+ font-size: 1em;
+ padding: 0;
+
+ &:hover {
+   opacity: 0.8;
+ }
+
+ &:focus {
+   outline: 2px solid var(--azul-escuro);
+   outline-offset: 2px;
+ }
 `
 
 function Cabecalho() {
+    const handleLogout = () => {
+        // Implementar lógica de logout aqui
+        console.log('Logout realizado');
+    };
+
     return (
         <CabecalhoEstilizado>
             <img src={logo} alt="logo da empresa Voll" />
             <Container>
                 <img src={perfil} alt="foto de perfil do usuário" />
-                <LinkEstilizado role='button' href="#">Sair</LinkEstilizado>
+                <ButtonEstilizado onClick={handleLogout}>Sair</ButtonEstilizado>
             </Container>
         </CabecalhoEstilizado>
 

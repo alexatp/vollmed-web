@@ -14,22 +14,21 @@ interface IImagens {
     consulta: string
 }
 
-const SpanEstilizado = styled.span<Props>`
-background-repeat: no-repeat;
-background-position: center;
-background-size: cover;
+const ImagemEstilizada = styled.img`
 width: 25px;
 height: 25px;
-background-image: ${props => props.imagem ? `url(${props.imagem})` : 'none'}
+margin-right: 8px;
 `
 
 const TituloEstilizado = styled.h2`
  color: var(--azul-claro);
+ margin: 0;
 `
 
 const ContainerEstilizado = styled.div`
  display: flex;
  align-items: center;
+ gap: 8px;
 `
 
 function Titulo({ imagem, children }: Props) {
@@ -42,7 +41,7 @@ function Titulo({ imagem, children }: Props) {
 
     return (
         <ContainerEstilizado>
-            {imagem && <SpanEstilizado imagem={listaDeImagens[imagem as keyof IImagens]} />}
+            {imagem && <ImagemEstilizada src={listaDeImagens[imagem as keyof IImagens]} alt="" aria-hidden="true" />}
             <TituloEstilizado>{children}</TituloEstilizado>
         </ContainerEstilizado>
     )

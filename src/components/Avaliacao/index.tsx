@@ -15,7 +15,7 @@ function Avaliacao({ profissionais }: { profissionais: IProfissional[] | null })
         <>
             <SecaoCard>
                 {profissionais?.map((profissional) => {
-                    return <Card profissional={profissional} />
+                    return <Card key={profissional.id} profissional={profissional} />
                 })}
             </SecaoCard>
             <Botao>Ver mais</Botao>

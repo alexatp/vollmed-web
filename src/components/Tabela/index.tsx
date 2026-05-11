@@ -33,7 +33,7 @@ function Tabela({ consultas }: { consultas: IConsulta[] | null }) {
     return (
         <>
             <TableContainer component={Paper}>
-                <Table sx={{ minWidth: 700 }} aria-label="tabela-customizada">
+                <Table sx={{ minWidth: 700 }} aria-label="Tabela de consultas agendadas do dia">
                     <TableHead>
                         <TableRow>
                             <CelulaEstilizada>Data</CelulaEstilizada>
@@ -45,9 +45,9 @@ function Tabela({ consultas }: { consultas: IConsulta[] | null }) {
                         </TableRow>
                     </TableHead>
                     <TableBody>
-                        {consultas?.map((linha) => {
+                        {consultas?.map((linha, index) => {
                             return (
-                                <LinhaEstilizada>
+                                <LinhaEstilizada key={`${linha.data}-${linha.horario}-${index}`}>
                                     <CelulaEstilizada component="th" scope="row">{new Date(linha.data).toLocaleDateString()}</CelulaEstilizada>
                                     <CelulaEstilizada>{linha.horario}</CelulaEstilizada>
                                     <CelulaEstilizada>{linha.profissional[0].nome}</CelulaEstilizada>

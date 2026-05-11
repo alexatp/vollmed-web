@@ -28,23 +28,43 @@ function Rodape() {
         <RodapeEstilizado>
             <ListaEstilizada>
                 <ItemEstilizado>
-                    <a href="#">
-                        <img src={facebook} alt="logo do facebook" />
+                    <a 
+                        href="https://facebook.com/voll" 
+                        aria-label="Visite nossa página no Facebook"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={facebook} alt="" aria-hidden="true" />
                     </a>
                 </ItemEstilizado>
                 <ItemEstilizado>
-                    <a href="#">
-                        <img src={whatsapp} alt="logo do Whats App" />
+                    <a 
+                        href="https://wa.me/+5511999999999" 
+                        aria-label="Entre em contato conosco pelo WhatsApp"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={whatsapp} alt="" aria-hidden="true" />
                     </a>
                 </ItemEstilizado>
                 <ItemEstilizado>
-                    <a href="#">
-                        <img src={instagran} alt="logo do Instagram" />
+                    <a 
+                        href="https://instagram.com/voll" 
+                        aria-label="Siga-nos no Instagram"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={instagran} alt="" aria-hidden="true" />
                     </a>
                 </ItemEstilizado>
                 <ItemEstilizado>
-                    <a href="#">
-                        <img src={Google} alt="logo do Google" />
+                    <a 
+                        href="https://google.com" 
+                        aria-label="Acesse nosso perfil no Google"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={Google} alt="" aria-hidden="true" />
                     </a>
                 </ItemEstilizado>   
             </ListaEstilizada>
